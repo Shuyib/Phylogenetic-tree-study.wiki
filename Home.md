@@ -1,0 +1,9 @@
+Welcome to the Phylogenetic-tree-study wiki!
+
+We are trying to figure out the similarities and differences between microbial sequences specifically the 16S ribosomal Ribonucleic acid (RNA) region. This is a very important region of the bacteria since it has a conserved and variable region. It is approximately 1500 nucleotides long but it can vary.
+
+In the past, the person @Shuyib who was doing the study was mostly interested in comparing sequences using conventional methods: character based methods and distance based methods. These are commonly used in bioinformatics/ Genomic Data Science. However, @Shuyib noticed that machine learning based methods could be a method called Hierarchical clustering can be substituted to help with the estimation of the phylogenetic tree. In addition, we noticed that we are almost close to meeting the tree of life just with the sequences used. But, for the few sequences we had.
+
+At the moment, we have updated the sequences to meet the constraint. That is, only **Drug resistant sequences preferably obtained from human beings**. Have been used to find common metrics e.g GC content, GA content and motifs. Surprisingly, the motifs annotated by [MEME](https://meme-suite.org/meme/). Were of plant ancestors. Which is quite intriguing. On the other hand, using [UniProt](https://www.uniprot.org/) gave us more clues that the genes related to the sequences were not annotated yet.
+
+Other objectives we'd like to achieve is figuring out motifs with Natural language based techniques for example [DNA BERT](https://github.com/jerryji1993/DNABERT), embeddings with visualization and similarity matching algorithms e.g with cosine similarity after NLP processing pipelines.
