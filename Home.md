@@ -2,7 +2,7 @@ Welcome to the Phylogenetic-tree-study wiki!
 
 # Introduction
 
-We are trying to figure out the similarities and differences between microbial sequences specifically the 16S ribosomal Ribonucleic acid (RNA) region. This is a very important region of the bacteria since it has a conserved and variable region. It is approximately 1500 nucleotides long but it can vary.
+We are trying to figure out the similarities and differences between microbial sequences specifically the 16S ribosomal Ribonucleic acid (RNA) region. This is a very important region of the bacteria & archaea since it has a conserved and variable region. It is approximately 1500 nucleotides long but it can vary.
 
 In the past, the person @Shuyib who was doing the study was mostly interested in comparing sequences using conventional methods: character based methods and distance based methods. These are commonly used in bioinformatics/ Genomic Data Science. However, @Shuyib noticed that machine learning based methods could be a method called Hierarchical clustering can be substituted to help with the estimation of the phylogenetic tree. In addition, we noticed that we are almost close to meeting the tree of life just with the sequences used. But, for the few sequences we had.
 
