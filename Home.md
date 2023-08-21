@@ -11,7 +11,7 @@ At the moment, we have updated the sequences to meet the constraint. That is, on
 
 Other objectives, we'd like to achieve is figuring out motifs with Natural language based techniques for example [DNA BERT](https://github.com/jerryji1993/DNABERT), embeddings with visualization and similarity matching algorithms e.g with cosine similarity after NLP processing pipelines.
 
-So far with cosine similarity metric is a similarity metric. We scored our sequences after padding them (adding zeros to shorter sequences so that they can match). Similar sequences will have a score closer to zero. Those that have are not will have values less than 0.5. That in terms of interpretation makes it quite easy to make sense of our results. We found out that they were really similar with some exception which we intend to investigate by visualizing the results in a Cartesian plane.
+So far with cosine similarity metric is a similarity metric. We scored our sequences after padding them (adding zeros to shorter sequences so that they can match). Similar sequences will have a score closer to zero. Those that have are not will have values less than 0.5. That in terms of interpretation makes it quite easy to make sense of our results. We found out that they were really similar with some exception which we intend to investigate by visualizing the results in a Cartesian plane or heatmap.
 
 
 # FAQ
