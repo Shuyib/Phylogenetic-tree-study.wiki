@@ -1,13 +1,21 @@
-Welcome to the Phylogenetic-tree-study wiki!
+# Welcome to the Phylogenetic-tree-study wiki!
 
-## 1  What we’re doing  
+## Table of Contents
+- [1  What we’re doing](#1--what-were-doing)
+- [2  Key things we’ve learned](#2--key-things-weve-learned-so-far)
+- [3  Behind the scenes — cosine_similarity.ipynb](#3--behind-the-scenes--cosine_similarityipynb)
+- [4  Next on the radar](#4--next-on-the-radar)
+- [5  FAQ — plain talk & analogies](#5--faq--plain-talk--analogies)
+
+
+## 1    What we’re doing  
 We compare 16S rRNA “barcodes” from ~30 bacteria and archaea.  
 Some stretches of the barcode never change (great anchor points), others change a lot (great for telling bugs apart).  
 Finding out which is which helps with things like CRISPR diagnostics or editing.
 
 ---
 
-## 2  Key things we’ve learned so far  
+## 2    Key things we’ve learned so far  
 | # | Take-away | In everyday words |
 |---|-----------|-------------------|
 | 1 | **Mixing classic and ML trees** | We build family trees the traditional way *and* run unsupervised-learning to double-check who’s related. |
@@ -41,14 +49,14 @@ Why it’s handy
 
 ---
 
-## 4  Next on the radar  
+## 4   Next on the radar  
 * Swap 6-mers for **DNA-BERT embeddings** and compare results.  
 * Mask the transposase-like motif and rerun cosine similarity—does clustering change?  
 * Feed the similarity matrix into **UMAP** for a 2-D “map” of our bugs.
 
 ---
 
-## 5  FAQ — plain talk & analogies  
+## 5   FAQ — plain talk & analogies  
 
 <details><summary>What is a phylogenetic tree?</summary>
 A family tree for microbes or genes. Close branches = close relatives.
@@ -95,8 +103,10 @@ Credit:
 * <https://www.nature.com/scitable/topicpage/reading-a-phylogenetic-tree-the-meaning-of-41956/#>
 * <https://en.wikipedia.org/wiki/16S_ribosomal_RNA>
 * <https://rosalind.info/glossary/gc-content/>
-* <https://www.biostars.org/p/286438/ & https://rosalind.info/glossary/k-mer-composition/>
+* <https://www.biostars.org/p/286438/> & <https://rosalind.info/glossary/k-mer-composition/>
 * <https://en.wikipedia.org/wiki/Gene_therapy>
 * <https://rosalind.info/glossary/crispr/>
 * <N.J. Provart Bioinformatic methods I and II coursera>
+
+
 *Last updated 2025-07-04*  
