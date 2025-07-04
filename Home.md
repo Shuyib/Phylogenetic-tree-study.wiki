@@ -56,7 +56,7 @@ Why it’s handy
 
 ---
 
-## 5 FAQ — plain talk & analogies  
+## 5  FAQ — plain talk & analogies  
 
 <details><summary>What is a phylogenetic tree?</summary>
 A family tree for microbes or genes. Close branches = close relatives.
