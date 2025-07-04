@@ -8,14 +8,14 @@
 - [5  FAQ — plain talk & analogies](#5--faq--plain-talk--analogies)
 
 
-## 1    What we’re doing  
+## 1  What we’re doing  
 We compare 16S rRNA “barcodes” from ~30 bacteria and archaea.  
 Some stretches of the barcode never change (great anchor points), others change a lot (great for telling bugs apart).  
 Finding out which is which helps with things like CRISPR diagnostics or editing.
 
 ---
 
-## 2    Key things we’ve learned so far  
+## 2  Key things we’ve learned so far  
 | # | Take-away | In everyday words |
 |---|-----------|-------------------|
 | 1 | **Mixing classic and ML trees** | We build family trees the traditional way *and* run unsupervised-learning to double-check who’s related. |
@@ -26,7 +26,7 @@ Finding out which is which helps with things like CRISPR diagnostics or editing.
 
 ---
 
-## 3  Behind the scenes — *cosine_similarity.ipynb*  
+## 3 Behind the scenes — *cosine_similarity.ipynb*  
 > *“Think of each genome as a bag of tiny LEGO bricks (k-mers).  
 > Cosine similarity asks: do two bugs have bricks in the same proportions?”*
 
@@ -49,14 +49,14 @@ Why it’s handy
 
 ---
 
-## 4   Next on the radar  
+## 4 Next on the radar  
 * Swap 6-mers for **DNA-BERT embeddings** and compare results.  
 * Mask the transposase-like motif and rerun cosine similarity—does clustering change?  
 * Feed the similarity matrix into **UMAP** for a 2-D “map” of our bugs.
 
 ---
 
-## 5   FAQ — plain talk & analogies  
+## 5 FAQ — plain talk & analogies  
 
 <details><summary>What is a phylogenetic tree?</summary>
 A family tree for microbes or genes. Close branches = close relatives.
