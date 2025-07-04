@@ -49,7 +49,7 @@ Why it’s handy
 
 ---
 
-## 4 Next on the radar  
+## 4  Next on the radar 
 * Swap 6-mers for **DNA-BERT embeddings** and compare results.  
 * Mask the transposase-like motif and rerun cosine similarity—does clustering change?  
 * Feed the similarity matrix into **UMAP** for a 2-D “map” of our bugs.
