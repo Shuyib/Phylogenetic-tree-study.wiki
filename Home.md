@@ -30,8 +30,7 @@ Finding out which is which helps with things like CRISPR diagnostics or editing.
 4. **Cosine similarity** – measures the angle between two rows.  
    * *0 degrees* ≈ “bugs are built the same way” (similar bugs).  
    * *90 degrees* ≈ “bugs share almost no bricks” (distant bugs).  
-5. **Plot a heat-map** – red squares = close cousins; blue squares = distant relatives.  
-6. **Quick checks** – the tight red block we expect for the *Staph aureus* strains shows up, so the method passes a basic smell test.
+5. **Plot a tree-diagrams** – if you are in the same clade we are related. The bigger the U formed the further we are related.  
 
 Why it’s handy  
 * **Fast sanity check** before diving into heavier phylogeny tools.  
