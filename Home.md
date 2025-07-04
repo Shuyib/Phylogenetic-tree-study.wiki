@@ -26,7 +26,7 @@ Finding out which is which helps with things like CRISPR diagnostics or editing.
 
 ---
 
-## 3 Behind the scenes — *cosine_similarity.ipynb*  
+## 3 Behind the scenes — cosine_similarity.ipynb 
 > *“Think of each genome as a bag of tiny LEGO bricks (k-mers).  
 > Cosine similarity asks: do two bugs have bricks in the same proportions?”*
 
