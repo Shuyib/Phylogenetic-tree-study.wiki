@@ -36,9 +36,22 @@ Finding out which is which helps with things like CRISPR diagnostics or editing.
 2. **Break into k-mers (k = 6)** – slides a 6-letter window, counts how many times each “brick” shows up.  
 3. **Vectorise** – every sample becomes a long row of numbers (brick counts).  
 4. **Cosine similarity** – measures the angle between two rows.  
-   * *0 degrees* ≈ “bugs are built the same way” (similar bugs).  
-   * *90 degrees* ≈ “bugs share almost no bricks” (distant bugs).  
+    - 0° = identical bug patterns (cosine = 1)
+    - 90° = completely unrelated bugs (cosine = 0)
+    - 180° = opposite bug patterns (cosine = -1)
 5. **Plot a tree-diagrams** – if you are in the same clade we are related. The bigger the U formed the further we are related.  
+  "In phylogenetic trees, organisms in the same clade are related through common ancestry. The deeper the branching point (common ancestor), the more distantly related the organisms are."
+
+  Visual clarification:
+       A ─┐
+          ├─── closer relationship (shallow branching)
+       B ─┘
+
+       C ─┐
+          │
+          ├─── more distant relationship (deeper branching)
+          │
+       D ─┘
 
 Why it’s handy  
 * **Fast sanity check** before diving into heavier phylogeny tools.  
