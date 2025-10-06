@@ -43,6 +43,8 @@ Finding out which is which helps with things like CRISPR diagnostics or editing.
   "In phylogenetic trees, organisms in the same clade are related through common ancestry. The deeper the branching point (common ancestor), the more distantly related the organisms are."
 
   Visual clarification:
+
+
        A ─┐
           ├─── closer relationship (shallow branching)
        B ─┘
